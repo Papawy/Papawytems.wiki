@@ -101,3 +101,36 @@ Get item name.
 
 _return_ :
   0 if item is not found, or 1 otherwise.
+
+***
+
+### Item Variables
+
+* **SetItemVar**
+
+    `SetItemVar(itemID, varID[], value)`
+
+Set an item variable. _varID_ is the variable name and value, the... value !
+
+_return_ :
+ 0 if item is not found, 1 if variable is created, 2 if variable is setted.
+
+* **RemoveItemVar**
+
+    `RemoveItemVar(itemID, varID[])`
+
+Remove an item variable. _varID_ is the variable name.
+
+_return_ :
+  0 if item is not found, 1 if variable was removed, 2 if variable was not found.
+
+* **GetItemVar**
+
+    `GetItemVar(itemID, varID[])`
+
+Get . _varID_ is the variable name.
+
+_return_ :
+  0 if item is not found or if variable doesn't exist, variable value if variable was found.
+
+
