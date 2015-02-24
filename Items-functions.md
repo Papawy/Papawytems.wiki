@@ -28,3 +28,12 @@ Destroy a specified item.
 
 _return_ :
  0 if item is not found, 1 if item is removed.
+
+* **SetItemPos**
+
+    `SetItemPos(itemID, Float:posx, Float:posy, Float:posz)`
+
+Set item position when it is shown.
+
+_return_ :
+  0 if item is not found, or 1 otherwise.
