@@ -8,7 +8,7 @@
 
 Create a new item with a specified itemSchema.
 
-return :
+_return_ :
  New created item ID.
 
 * **CreateItemEx**
@@ -17,5 +17,5 @@ return :
 
 Create a new item with a specified itemSchema and positions.
 
-return :
+_return_ :
  New created item ID.
