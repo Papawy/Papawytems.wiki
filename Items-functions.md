@@ -2,6 +2,8 @@
 
 ***
 
+### Creation/Destruction
+
 * **CreateItem**
 
     `CreateItem(schemaID)`
@@ -28,6 +30,10 @@ Destroy a specified item.
 
 _return_ :
  0 if item is not found, 1 if item is removed.
+
+***
+
+### Positions & Rotations
 
 * **SetItemPos**
 
@@ -61,6 +67,37 @@ _return_ :
     `GetItemRot(itemID, &Float:rotx, &Float:roty, &Float:rotz)`
 
 Get item rotations.
+
+_return_ :
+  0 if item is not found, or 1 otherwise.
+
+***
+
+### Item Name
+
+* **SetItemName**
+
+    `SetItemName(itemID, itemName[])`
+
+Set item name.
+
+_return_ :
+  0 if item is not found, or 1 otherwise.
+
+* **SetItemDefaultName**
+
+    `SetItemDefaultName(itemID)`
+
+Set item default name (name defined by schema name).
+
+_return_ :
+  0 if item is not found, or 1 otherwise.
+
+* **GetItemName**
+
+    `GetItemName(itemID, itemName[], len = sizeof(itemName))`
+
+Get item name.
 
 _return_ :
   0 if item is not found, or 1 otherwise.
