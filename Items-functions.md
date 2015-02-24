@@ -133,4 +133,73 @@ Get . _varID_ is the variable name.
 _return_ :
   0 if item is not found or if variable doesn't exist, variable value if variable was found.
 
+***
 
+### Item Properties
+
+* **GetItemType**
+
+    `GetItemType(itemID)`
+
+Get item type.
+
+_return_ :
+  0 if item is not found, or type otherwise.
+
+* **GetItemModel**
+
+    `GetItemModel(itemID)`
+
+Get item model.
+
+_return_ :
+  0 if item is not found, or model id otherwise.
+
+* **GetItemObjectID**
+
+    `GetItemObjectID(itemID)`
+
+Get item object id inside SAMP server.
+
+_return_ :
+  0 if item is not found, or object id otherwise.
+
+* **SetItemDrawDistance**
+
+    `SetItemDrawDistance(itemID, Float:distance)`
+
+Set item draw distance.
+
+_return_ :
+  0 if item is not found, or 1 otherwise.
+
+***
+
+### Rendering
+
+* **ShowItem**
+
+    `ShowItem(itemID)`
+
+Show item with previously saved positions and rotations.
+
+_return_ :
+  0 if item is not found, 2 if it's already shown or 1 otherwise.
+
+* **HideItem**
+
+    `HideItem(itemID)`
+
+Hide item.
+
+_return_ :
+  0 if item is not found, 2 if it's already hidden or 1 otherwise.
+
+* **IsItemShown**
+
+    `IsItemShown(itemID)`
+
+Check if item is shown.
+
+_return_ :
+  0 is item is not found, 1 if it's shown, or 2 ir it's hidden.
