@@ -33,7 +33,34 @@ _return_ :
 
     `SetItemPos(itemID, Float:posx, Float:posy, Float:posz)`
 
-Set item position when it is shown.
+Set item positions when it is shown.
+
+_return_ :
+  0 if item is not found, or 1 otherwise.
+
+* **GetItemPos**
+
+    `GetItemPos(itemID, &Float:posx, &Float:posy, &Float:posz)`
+
+Get item positions.
+
+_return_ :
+  0 if item is not found, or 1 otherwise.
+
+* **SetItemRot**
+
+    `SetItemRot(itemID, Float:rotx, Float:roty, Float:rotz)`
+
+Set item rotations when it is shown.
+
+_return_ :
+  0 if item is not found, or 1 otherwise.
+
+* **GetItemRot**
+
+    `GetItemRot(itemID, &Float:rotx, &Float:roty, &Float:rotz)`
+
+Get item rotations.
 
 _return_ :
   0 if item is not found, or 1 otherwise.
