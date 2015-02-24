@@ -19,3 +19,12 @@ Create a new item with a specified itemSchema and positions.
 
 _return_ :
  New created item ID.
+
+* **DestroyItem**
+
+    `DestroyItem(itemID)`
+
+Destroy a specified item.
+
+_return_ :
+ 0 if item is not found, 1 if item is removed.
