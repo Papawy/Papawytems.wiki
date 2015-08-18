@@ -173,6 +173,15 @@ Set item draw distance.
 _return_ :
   0 if item is not found, or 1 otherwise.
 
+* **GetItemSchemaID**
+
+    `GetItemSchemaID(itemID)`
+
+Get an itemSchema ID of the give item ID.
+
+_return_ :
+  -1 if item is not found or itemSchema id if it was found.
+
 ***
 
 ### Rendering
